@@ -48,3 +48,8 @@ Choose you dependencies software:
 	        implementation 'com.github.Medialo:PbmYaml:Tag'
 	}
 ```
+
+### Step - 3 Version
+
+Replace the Tag by any PbmYaml version.
+Latest version: [![Latest version](https://jitpack.io/v/Medialo/PbmYaml.svg)](https://jitpack.io/#Medialo/PbmYaml)
