@@ -7,7 +7,7 @@ Choose you decencies software:
 |-|-|
 
 
-[create an anchor](#anchors-in-markdown)
+[create an anchor](#step-2---gradle)
 
 ### Step 2 - Maven(#some-markdown-heading)
 
