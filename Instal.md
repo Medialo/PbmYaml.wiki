@@ -1,7 +1,7 @@
 ### Step 1
 
 ***
-Choose you decencies software:
+Choose you dependencies software:
 
 | [Maven](#step-2---maven)| [Gradle](#step-2---gradle)|
 |-|-|
