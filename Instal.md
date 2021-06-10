@@ -3,13 +3,11 @@
 ***
 Choose you decencies software:
 
-| Maven | Gradle |
+| [Maven](#step-2---maven)| [Gradle](#step-2---gradle)|
 |-|-|
 
 
-[create an anchor](#step-2---gradle)
-
-### Step 2 - Maven(#some-markdown-heading)
+### Step 2 - Maven
 
 ***
 
